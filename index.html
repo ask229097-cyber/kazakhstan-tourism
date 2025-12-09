@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Қазақстан Туризмі</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=1600') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      font-size: 48px;
+    }
+    nav {
+      background: #0b3b78;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+    }
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #0b3b78;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    footer {
+      background: #0b3b78;
+      padding: 20px;
+      text-align: center;
+      color: #fff;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Қазақстан Туризмі</h1>
+  </header>
+
+  <nav>
+    <a href="#about">Қазақстан</a>
+    <a href="#places">Туристік орындар</a>
+    <a href="#contact">Байланыс</a>
+  </nav>
+
+  <div class="container" id="about">
+    <h2 class="section-title">Курс барысында үйренген дағдылар</h2>
+    <p>
+      Бұл сайтты жасау барысында төмендегі курстардан алған білімдер қолданылды:
+    </p>
+    <ul>
+      <li>HTML, CSS, and Javascript for Web Developers</li>
+      <li>Introduction to CSS3</li>
+      <li>Coding the Static Restaurant Site</li>
+      <li>Introduction to Javascript and Ajax: Building Web Apps</li>
+    </ul>
+    <p>
+      Осы курстар веб‑сайт құрылымы, стильдеу, жауап беру дизайны және Javascript арқылы динамикалық функционал жасауға көмектесті.
+    </p>
+  </div>
+
+  <div class="container" id="places">
+    <h2 class="section-title">Танымал туристік орындар</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?w=1600" />
+        <div class="card-content">
+          <h3>Бурабай</h3>
+          <p>Табиғатпен үйлескен таулар мен таза көлдер мекені.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://dknews.kz/storage/news/2025-12/ia8QJ0PGePcjbp5wX9hPpnXhSIk5I59BIxY17flR.jpg" />
+        <div class="card-content">
+          <h3>Алматы</h3>
+          <p>Қазақстанның мәдени астанасы, таулар мен қаланың үйлесімі.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0lPoLl6bzBxrQQdVCLMp8V2v6mVax-kKKlg&s" />
+        <div class="card-content">
+          <h3>Шарын шатқалы</h3>
+          <p>Еуропадағы Үлкен каньонға ұқсас табиғи ғажайып.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <p>© 2025 Қазақстан Туризмі | Барлық құқықтар қорғалған</p>
+  </footer>
+</body>
+</html>
